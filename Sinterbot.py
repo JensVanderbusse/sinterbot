@@ -4,7 +4,8 @@ from datetime import datetime
 from collections import defaultdict
 import random
 import os
-TOKEN = os.environ.get("TOKEN")
+TOKEN = os.getenv("DISCORD_TOKEN")
+
 gebruikers_vragen = defaultdict(int)
 
 class MyClient(discord.Client):
